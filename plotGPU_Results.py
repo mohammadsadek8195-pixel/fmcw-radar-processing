@@ -23,7 +23,7 @@ import matplotlib.gridspec as gridspec
 print("Loading 3D Radar Cube from GPU...")
 
 # 0. PROJECT FOLDER
-PROJECT_PATH = r"C:\Users\miudi\OneDrive\Radar_project"
+PROJECT_PATH = str(__import__('pathlib').Path(__file__).resolve().parent)
 RESULT_FILE = "radar_results.bin"
 
 os.chdir(PROJECT_PATH)
